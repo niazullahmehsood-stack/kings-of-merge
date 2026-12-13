@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#d4af37">
+  <meta name="description" content="Kings of Merge: Royal VIP — an original royal merge puzzle demo.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-512.png">
+  <link rel="stylesheet" href="style.css">
+  <title>Kings of Merge: Royal VIP</title>
+</head>
+<body>
+  <main class="wrap">
+    <header class="top">
+      <div class="brand"><div class="crown">♛</div><div><h1>Kings of Merge</h1><small>ROYAL VIP</small></div></div>
+      <button id="langBtn" class="language">العربية</button>
+    </header>
+
+    <section class="wallet">
+      <div>🪙 <span id="goldLabel">Gold Coins</span><b id="gold">250</b></div>
+      <div>💎 <span id="diamondLabel">Diamonds</span><b id="diamonds">10</b></div>
+      <div>⭐ <span id="pointsLabel">Royal Points</span><b id="points">0</b></div>
+    </section>
+
+    <section class="hero">
+      <div><small id="eyebrow">THE ROYAL PUZZLE</small><h2 id="headline">Merge. Rise. Rule.</h2>
+      <p id="intro">Combine matching royal items to discover greater treasures.</p></div>
+      <div class="heroCrown">👑</div>
+    </section>
+
+    <section class="panel">
+      <div class="panelHead"><div><h2 id="boardTitle">Royal Board</h2><p id="boardHelp">Tap two matching items to merge them.</p></div>
+      <button id="resetBtn" class="secondary">↻ <span id="resetText">Reset</span></button></div>
+      <div id="board" class="board" aria-label="Merge game board"></div>
+      <div class="stats"><span id="level">Treasure level: 1</span><span id="moves">Moves: 0</span></div>
+    </section>
+
+    <section class="panel">
+      <div class="panelHead"><div><h2 id="memberTitle">Royal Membership</h2><p id="memberIntro">Choose your royal status.</p></div></div>
+      <div class="plans">
+        <article class="plan standard"><div class="planIcon">🛡️</div><h3>STANDARD</h3><strong>FREE</strong><p id="standardDesc">Core merge game and daily rewards.</p><button disabled id="currentBtn">Current plan</button></article>
+        <article class="plan vip"><div class="planIcon">👑</div><h3>VIP</h3><strong>$4.99 <small>/ month</small></strong><p id="vipDesc">Bonus rewards and exclusive stages.</p><button data-plan="VIP" id="vipBtn">View VIP</button></article>
+        <article class="plan svip"><div class="planIcon">💠</div><h3>SVIP</h3><strong>$9.99 <small>/ month</small></strong><p id="svipDesc">Royal rewards and premium stages.</p><button data-plan="SVIP" id="svipBtn">View SVIP</button></article>
+      </div>
+      <p class="disclaimer" id="paymentNote">Demo only: no real payments are processed. Connect a verified store or payment provider before selling memberships.</p>
+    </section>
+    <footer><span>© Kings of Merge: Royal VIP</span><span id="saveNote">Demo saves on this device.</span></footer>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="game.js"></script>
+</body>
+</html>
