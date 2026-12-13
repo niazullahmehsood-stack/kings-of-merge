@@ -1,0 +1,12 @@
+{
+  "name": "Kings of Merge: Royal VIP",
+  "short_name": "Kings of Merge",
+  "description": "An original royal merge puzzle game with Standard, VIP and SVIP tiers.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f19",
+  "theme_color": "#d4af37",
+  "icons": [{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
+}
